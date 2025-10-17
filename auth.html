@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calin Laboratories | Login & Signup</title>
+  <link rel="stylesheet" href="auth.css">
+  <link rel="icon" type="image/png" href="images/logo.png">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <a href="index.html" title="Back to Home">Calin Laboratories</a>
+    </div>
+    <ul>
+      <li><a href="index.html" title="Go to Home Page">Home</a></li>
+      <li><a href="about.html" title="Learn more About Us">About</a></li>
+      <li><a href="services.html" title="Explore Our Services">Services</a></li>
+      <li><a href="blog.html" title="Read Our Blog">Blog</a></li>
+      <li><a href="contact.html" title="Get in Touch with Us">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Auth Section -->
+  <section class="auth-section fade-in">
+    <div class="auth-container">
+      <div class="form-box">
+        <h2>Login</h2>
+        <form>
+          <input type="text" placeholder="Email or Username" required>
+          <input type="password" placeholder="Password" required>
+          <button type="submit" class="btn" title="Click to log in">Login</button>
+        </form>
+      </div>
+
+      <div class="form-box">
+        <h2>Sign Up</h2>
+        <form>
+          <input type="text" placeholder="Full Name" required>
+          <input type="email" placeholder="Email" required>
+          <input type="password" placeholder="Password" required>
+          <button type="submit" class="btn" title="Click to create account">Sign Up</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2025 Calin Laboratories | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    // Ripple for buttons
+    document.querySelectorAll('.btn').forEach(btn => {
+      btn.addEventListener('click', function(e) {
+        const circle = document.createElement('span');
+        circle.classList.add('ripple');
+        const rect = this.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        circle.style.left = x + 'px';
+        circle.style.top = y + 'px';
+        this.appendChild(circle);
+        setTimeout(() => circle.remove(), 600);
+      });
+    });
+  </script>
+
+</body>
+</html>

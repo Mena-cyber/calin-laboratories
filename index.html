@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Calin Laboratories | Environmental & Analytical Testing</title>
+  <link rel="stylesheet" href="index.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo"><a href="index.html" title="Back to Home">Calin Laboratories</a></div>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="auth.html">Login</a></li>
+      </ul>
+      <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+    </nav>
+  </header>
+
+  <section class="hero fade-in">
+    <div class="hero-content">
+      <h1>Trusted Environmental Testing</h1>
+      <p>Delivering accurate, reliable, and sustainable laboratory solutions for water, food, soil, and industrial safety.</p>
+      <button class="btn" title="Click to contact us now">Contact Us Today</button>
+    </div>
+  </section>
+
+  <section class="intro fade-in">
+    <h2>Welcome to Calin Laboratories</h2>
+    <p>We specialize in water and wastewater analysis, food testing, soil and sediment analysis, waste management, bioremediation, toxicity testing, and industrial pollution monitoring.</p>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-columns">
+      <div class="footer-about">
+        <h3>Calin Laboratories</h3>
+        <p>Precise and sustainable analytical solutions.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li></ul>
+      </div>
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" title="X"><i class="fab fa-x-twitter"></i></a>
+          <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <p class="footer-bottom">&copy; 2025 Calin Laboratories</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.btn').forEach(btn=>{
+      btn.addEventListener('click', function(e){
+        const span=document.createElement('span'); span.className='ripple';
+        const r=this.getBoundingClientRect(); span.style.left = (e.clientX - r.left) + 'px'; span.style.top = (e.clientY - r.top) + 'px';
+        this.appendChild(span); setTimeout(()=>span.remove(),700);
+      });
+    });
+  </script>
+</body>
+</html>

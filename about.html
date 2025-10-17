@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About Us | Calin Laboratories</title>
+  <link rel="stylesheet" href="about.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo"><a href="index.html">Calin Laboratories</a></div>
+    <ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="about.html" class="active">About</a></li><li><a href="services.html">Services</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li></ul>
+    <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+  </nav>
+
+  <section class="hero fade-in">
+    <h1>About Calin Laboratories</h1>
+    <p>Committed to accurate environmental testing and sustainable solutions.</p>
+  </section>
+
+  <section class="about-overview fade-in">
+    <h2>Our Story</h2>
+    <p>Calin Laboratories provides water, food, soil and industrial testing services, specializing in waste management, bioremediation, toxicity testing and pollution monitoring.</p>
+  </section>
+
+  <section class="mission-vision stagger-parent">
+    <div class="mv-grid">
+      <div class="mv-card fade-in"><i class="fas fa-bullseye"></i><h3>Mission</h3><p>Deliver precise, innovative, and sustainable analytical solutions.</p></div>
+      <div class="mv-card fade-in"><i class="fas fa-eye"></i><h3>Vision</h3><p>To be a leading laboratory in Africa for environmental analysis.</p></div>
+      <div class="mv-card fade-in"><i class="fas fa-handshake"></i><h3>Values</h3><p>Integrity, accuracy, innovation, sustainability.</p></div>
+    </div>
+  </section>
+
+  <section class="team stagger-parent">
+    <h2>Meet the Team</h2>
+    <div class="team-grid">
+      <div class="team-member fade-in"><img src="images/team1.jpg" alt="Team" title="Lead Scientist"><h3>Dr. Ada Johnson</h3><p>Lead Scientist</p></div>
+      <div class="team-member fade-in"><img src="images/team2.jpg" alt="Team" title="Environmental Analyst"><h3>Engr. Chiemena Ariole</h3><p>Environmental Analyst</p></div>
+      <div class="team-member fade-in"><img src="images/team3.jpg" alt="Team" title="Quality Manager"><h3>Mrs. Grace Obi</h3><p>Quality Assurance</p></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2025 Calin Laboratories</p>
+  </footer>
+
+  <script>
+    (function(){const faders=document.querySelectorAll('.fade-in');const obs=new IntersectionObserver((entries,obsr)=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obsr.unobserve(e.target)}})},{threshold:0.2});faders.forEach(f=>obs.observe(f))})();
+  </script>
+</body>
+</html>

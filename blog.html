@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calin Laboratories | Blog</title>
+  <link rel="stylesheet" href="blog.css">
+  <link rel="icon" type="image/png" href="images/logo.png">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <a href="index.html" title="Back to Home">Calin Laboratories</a>
+    </div>
+    <ul>
+      <li><a href="index.html" title="Go to Home Page">Home</a></li>
+      <li><a href="about.html" title="Learn more About Us">About</a></li>
+      <li><a href="services.html" title="Explore Our Services">Services</a></li>
+      <li><a href="blog.html" title="Read Our Blog">Blog</a></li>
+      <li><a href="contact.html" title="Get in Touch with Us">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Blog Section -->
+  <section class="blog-section fade-in">
+    <h1>Our Insights & Research</h1>
+    <p>Stay updated with expert analyses and environmental insights from Calin Laboratories.</p>
+
+    <div class="blog-container">
+      <article class="blog-post fade-in">
+        <img src="images/water-quality.jpg" alt="Water Quality Testing" title="Water Quality Testing">
+        <h3>The Importance of Water Quality Testing</h3>
+        <p>Clean water is vital for life. Learn how Calin Laboratories ensures safe and sustainable water for communities and industries...</p>
+        <a href="post1.html" class="btn read-more" title="Click to read the full article">Read More</a>
+      </article>
+
+      <article class="blog-post fade-in">
+        <img src="images/waste-management.jpg" alt="Waste Management Solutions" title="Waste Management Solutions">
+        <h3>Innovative Waste Management Solutions</h3>
+        <p>Modern waste management techniques are changing how we protect the environment. Here’s how we contribute to sustainability...</p>
+        <a href="post2.html" class="btn read-more" title="Click to read the full article">Read More</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Calin Laboratories | All Rights Reserved</p>
+    <div class="social-links">
+      <a href="#" title="Follow us on Facebook"><img src="images/facebook.png" alt="Facebook"></a>
+      <a href="#" title="Follow us on Instagram"><img src="images/instagram.png" alt="Instagram"></a>
+      <a href="#" title="Follow us on X"><img src="images/x.png" alt="X"></a>
+      <a href="#" title="Follow us on WhatsApp"><img src="images/whatsapp.png" alt="WhatsApp"></a>
+      <a href="#" title="Follow us on TikTok"><img src="images/tiktok.png" alt="TikTok"></a>
+    </div>
+  </footer>
+
+  <script>
+    // Ripple effect for buttons
+    document.querySelectorAll('.btn').forEach(btn => {
+      btn.addEventListener('click', function(e) {
+        const circle = document.createElement('span');
+        circle.classList.add('ripple');
+        const rect = this.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        circle.style.left = x + 'px';
+        circle.style.top = y + 'px';
+        this.appendChild(circle);
+        setTimeout(() => circle.remove(), 600);
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact Us | Calin Laboratories</title>
+  <meta name="description" content="Contact Calin Laboratories for expert water, food, soil, and environmental testing. Get in touch today for trusted laboratory services in Nigeria." />
+  <meta name="keywords" content="contact Calin Laboratories, water testing Nigeria, food lab Lagos, soil testing contact, environmental analysis" />
+  <meta property="og:title" content="Contact Us | Calin Laboratories" />
+  <meta property="og:description" content="Reach out to Calin Laboratories for inquiries about testing services, partnerships, and support." />
+  <meta property="og:image" content="images/contact-bg.jpg" />
+  <meta property="og:type" content="website" />
+
+  <link rel="stylesheet" href="contact.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo"><a href="index.html" title="Back to Home">Calin Laboratories</a></div>
+      <ul class="nav-links">
+        <li><a href="index.html" title="Home">Home</a></li>
+        <li><a href="about.html" title="About">About</a></li>
+        <li><a href="services.html" title="Services">Services</a></li>
+        <li><a href="blog.html" title="Blog">Blog</a></li>
+        <li><a href="contact.html" title="Get in Touch" class="active">Contact</a></li>
+        <li><a href="auth.html" title="Login / Signup">Login</a></li>
+      </ul>
+      <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+    </nav>
+  </header>
+
+  <section class="hero fade-in">
+    <div class="hero-text">
+      <h1>Contact Us</h1>
+      <p>We’re here to answer your questions and provide solutions.</p>
+    </div>
+  </section>
+
+  <section class="contact-section fade-in">
+    <div class="contact-grid stagger-parent stagger-fast">
+      <div class="contact-info fade-in">
+        <h2>Get in Touch</h2>
+        <p><i class="fas fa-map-marker-alt"></i> 123 Laboratory Street, Lagos, Nigeria</p>
+        <p><i class="fas fa-phone"></i> +234 913 901 9368</p>
+        <p><i class="fas fa-envelope"></i> chiariole2023@gmail.com</p>
+      </div>
+
+      <div class="contact-form fade-in">
+        <h2>Send a Message</h2>
+        <form>
+          <label for="name">Name</label>
+          <input id="name" type="text" placeholder="Your full name" title="Enter your full name" required>
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="Your email address" title="Enter a valid email" required>
+          <label for="phone">Phone</label>
+          <input id="phone" type="tel" placeholder="Your phone number" title="Enter your phone number">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="Write your message here" title="Type your message" required></textarea>
+          <button type="submit" class="btn" title="Click to send your message">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="map-section fade-in">
+    <h2>Find Us</h2>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!..." width="100%" height="300" style="border:0;border-radius:12px;" allowfullscreen="" loading="lazy"></iframe>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-columns">
+      <div class="footer-about">
+        <h3>Calin Laboratories</h3>
+        <p>Delivering precise, innovative, and sustainable analytical solutions for water, food, soil, and the environment.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html" title="About">About</a></li>
+          <li><a href="services.html" title="Services">Services</a></li>
+          <li><a href="blog.html" title="Blog">Blog</a></li>
+          <li><a href="index.html" title="Home">Home</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="#" title="Follow us on Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" title="Follow us on X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+          <a href="#" title="Follow us on Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" title="Chat with us on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" title="Follow us on TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+    <p class="footer-bottom">&copy; 2025 Calin Laboratories. All rights reserved.</p>
+  </footer>
+
+  <button class="scroll-top" title="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+
+  <script>
+    // menu, scroll, fade, ripple
+    const toggle=document.querySelector('.menu-toggle'), navLinks=document.querySelector('.nav-links');
+    toggle.addEventListener('click', ()=>navLinks.classList.toggle('active'));
+    const scrollBtn=document.querySelector('.scroll-top');
+    window.addEventListener('scroll', ()=>{ scrollBtn.style.display = window.scrollY>200 ? 'block' : 'none' });
+    scrollBtn.addEventListener('click', ()=>window.scrollTo({top:0,behavior:'smooth'}));
+
+    (function(){
+      const faders=document.querySelectorAll('.fade-in');
+      const appearOptions={threshold:0.2};
+      const observer=new IntersectionObserver((entries,obs)=>{
+        entries.forEach(entry=>{
+          if(entry.isIntersecting){
+            if(entry.target.classList.contains('stagger-parent')){
+              const children=entry.target.querySelectorAll('.fade-in');
+              let speed=200;
+              if(entry.target.classList.contains('stagger-fast')) speed=150;
+              if(entry.target.classList.contains('stagger-slow')) speed=300;
+              children.forEach((c,i)=>setTimeout(()=>c.classList.add('visible'), i*speed));
+            } else entry.target.classList.add('visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, appearOptions);
+      faders.forEach(f=>observer.observe(f));
+    })();
+
+    (function(){
+      function bindRipple(selector){ document.querySelectorAll(selector).forEach(el=>{
+        el.addEventListener('click', function(e){
+          const span=document.createElement('span'); span.classList.add('ripple');
+          const r=this.getBoundingClientRect(); const x=e.clientX-r.left; const y=e.clientY-r.top;
+          span.style.left=x+'px'; span.style.top=y+'px'; this.appendChild(span);
+          setTimeout(()=>span.remove(),700);
+        });
+      });}
+      bindRipple('button, .btn, .social-links a');
+      bindRipple('.team-member img, .service-card i');
+    })();
+  </script>
+</body>
+</html>
